@@ -1,0 +1,39 @@
+.paragraphBlue {
+  color: #0b3951;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 0;
+}
+
+.paragraphOrange {
+  color: #ff883f;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 0;
+}
+
+.paragraphGray {
+  color: #605e5e;
+}
+
+.widthHalf {
+  width: 50%;
+}
+
+.widthFull {
+  width: 100%;
+}
+
+.content {
+  font-size: 1.15rem;
+  text-align: justify;
+  color: #0b3951;
+}
+
+.swiper-slide {
+  width: 20%;
+}
+
+.swiper-wrapper {
+  width: 100%;
+}

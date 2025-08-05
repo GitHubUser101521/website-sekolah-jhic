@@ -1,0 +1,23 @@
+.header {
+  color: #0b3951;
+  font-weight: bold;
+  font-size: 1.5rem;
+  margin-bottom: 0;
+  border-bottom: solid #ff883f 1px;
+  width: 100%;
+}
+
+.paddingThree {
+  padding: 3rem;
+  padding-bottom: 0;
+  flex-direction: column;
+}
+
+.orderedList {
+  list-style: decimal;
+  margin-left: 1.5rem;
+
+  li:not(:last-child) {
+    margin-bottom: 1rem;
+  }
+}

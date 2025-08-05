@@ -1,0 +1,12 @@
+.container {
+  padding: 2rem 6rem;
+}
+
+.registerButton {
+  background-color: #014175;
+  padding: 1.25rem 1.5rem;
+  color: #fcb925;
+  border-radius: 1rem;
+  font-weight: 500;
+  cursor: not-allowed;
+}

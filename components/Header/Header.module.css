@@ -1,0 +1,20 @@
+.container {
+  padding: 2rem 6rem;
+  border-bottom: solid #ff883f 1px;
+}
+
+.logo {
+  width: 14rem;
+}
+
+.navigationBtn {
+  font-size: 1rem;
+  color: #0b3951;
+  font-weight: bold;
+}
+
+.navigationActive {
+  color: #ff883f;
+  font-weight: bold;
+  font-size: 1rem;
+}

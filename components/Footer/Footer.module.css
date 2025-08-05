@@ -1,0 +1,18 @@
+.container {
+  background-color: #ff883f;
+  padding: 2rem 6rem;
+  padding-bottom: 10rem;
+  border-top: solid #0b3951 0.75rem;
+  margin-top: 3rem;
+}
+
+.pinIcon {
+  width: 1.25rem;
+}
+
+.paragraph {
+  color: #0b3951;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 0;
+}
